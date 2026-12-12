@@ -1,0 +1,113 @@
+{
+ "updated": "2026-12-12T05:05:48.067782+00:00",
+ "items": [
+  {
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T22:11:37+05:30"
+  },
+  {
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T19:07:18+05:30"
+  },
+  {
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T18:10:00+05:30"
+  },
+  {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T17:30:03+05:30"
+  },
+  {
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T15:16:48-05:00"
+  },
+  {
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T14:49:37+05:30"
+  },
+  {
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T14:28:28-05:00"
+  },
+  {
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T13:43:21+05:30"
+  },
+  {
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T13:20:25-05:00"
+  },
+  {
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T12:48:35-05:00"
+  },
+  {
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T12:30:58-05:00"
+  },
+  {
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T12:09:20-05:00"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA Advisories",
+   "date": "2026-12-11T12:00:00+00:00"
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "date": "2026-12-10T12:00:00+00:00"
+  },
+  {
+   "title": "Systerel S2OPC",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+   "source": "CISA Advisories",
+   "date": "2026-12-10T12:00:00+00:00"
+  },
+  {
+   "title": "Sunhillo Sureline",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+   "source": "CISA Advisories",
+   "date": "2026-12-10T12:00:00+00:00"
+  },
+  {
+   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "source": "CISA Advisories",
+   "date": "2026-12-10T12:00:00+00:00"
+  },
+  {
+   "title": "Dynon SkyView HDX EFIS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+   "source": "CISA Advisories",
+   "date": "2026-12-10T12:00:00+00:00"
+  }
+ ]
+}
