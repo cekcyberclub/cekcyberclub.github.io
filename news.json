@@ -1,0 +1,113 @@
+{
+ "updated": "2026-12-19T16:30:26.788369+00:00",
+ "items": [
+  {
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "date": "2026-12-19T12:53:54+05:30"
+  },
+  {
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "date": "2026-12-19T12:27:04+05:30"
+  },
+  {
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "date": "2026-12-19T12:19:06+05:30"
+  },
+  {
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T10:26:32-05:00"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T10:17:34-05:00"
+  },
+  {
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T23:15:31+05:30"
+  },
+  {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T23:14:35+05:30"
+  },
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T17:41:27-05:00"
+  },
+  {
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T17:32:23+05:30"
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T16:11:31-05:00"
+  },
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T15:12:09-05:00"
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T14:54:51-05:00"
+  },
+  {
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "date": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "source": "CISA Advisories",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Lantronix Inc. EDS5000",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "CISA Advisories",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "DPS Telecom NetGuardian832-G5",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "source": "CISA Advisories",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Crebri Technologies ERP",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "source": "CISA Advisories",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Tenda Technology Co. HG15",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA Advisories",
+   "date": "2026-12-17T12:00:00+00:00"
+  }
+ ]
+}
